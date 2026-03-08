@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form accept="#">
+      <label for="Disaster Type">Disaster Type</label>
+      <select id="division" name="division" required>
+           <option value="Cyclone">Cyclone</option>
+           <option value="Flood">Flood</option>
+           <option value="Earthquake">Earthquake</option>
+           <option value="Riverbank Erosion">Riverbank Erosion</option>
+      </select><br>
+      <label>Closer Location</label><br>
+      <label for="house">House/Road/Area:</label>
+  <input type="text" id="house" name="house" autocomplete="street-address" 
+         placeholder="House 45, Road 12, Kāfrul" required>
+  
+  <label for="postcode">Postal Code (4 digits):</label>
+  <input type="text" id="postcode" name="postcode" autocomplete="postal-code" 
+         pattern="[0-9]{4}" maxlength="4" placeholder="1209" required>
+  
+  <label for="city">City:</label>
+  <input type="text" id="city" name="city" autocomplete="address-level2" 
+         placeholder="Dhaka" required>
+  
+  <label for="division">Division (optional):</label>
+  <input type="text" id="division" name="division" autocomplete="address-level1" 
+         placeholder="Dhaka Division">
+    </form>
+    
+</body>
+</html>

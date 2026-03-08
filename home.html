@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DisasterAid BD</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="style/home.css" rel="stylesheet">
+   
+</head>
+
+<body>
+    <div class="pop_login">
+        <div class="pop">
+            <form action="#">
+                <label for="email">email</label><br>
+                <input type="email" id="email" name="email" placeholder="*******@gmail.com" required><br>
+                <label for="password">password</label><br>
+                <input type="password" id="password" name="password" required><br>
+                <input type="submit">
+            </form>
+            <p class="error"></p>
+        </div>
+    </div>
+<!-- HEADER -->
+<header class="d-flex justify-content-between align-items-center flex-wrap">
+    <h1 class="mb-2">DisasterAid BD</h1>
+    <nav>
+        <a href="#" class="text-white me-3 text-decoration-none">Home</a>
+        <a href="#" class="text-white me-3 text-decoration-none">Map</a>
+        <a href="#" class="text-white me-3 text-decoration-none">Dashboard</a>
+        <a href="#" class="text-white text-decoration-none ">Login</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero container">
+    <h2>Smart Disaster Governance Platform</h2>
+    <p class="mt-3">
+        Connecting Victims, Volunteers, Donors, and Authorities 
+        through AI-assisted disaster coordination.
+    </p>
+    <button class="btn btn-primary mt-3">Report Disaster</button>
+</section>
+
+<!-- ROLE SECTION -->
+<section class="container mb-5">
+    <h3 class="text-center mb-4">User Roles & Responsibilities</h3>
+
+    <div class="role-container">
+
+        <div class="role-box">
+            <h5>Victim</h5>
+            <ul>
+                <li>Report disasters in real-time</li>   
+                <li>Request food, medicine, shelter</li>   
+                <li>Track assigned relief camp  </li>
+                <li>Receive Verified Assitance  </li>
+            </ul>
+        </div>
+
+        <div class="role-box">
+            <h5>Volunteer</h5>
+            <p>
+                <li> View nearby disaster areas  </li>
+                <li> Deliver relief supplies  </li>
+                <li> Assist in camps</li>  
+                <li>confirm distribution Records</li>  
+            </p>
+        </div>
+
+        <div class="role-box">
+            <h5>Donor</h5>
+            <p>
+                <li>Donate funds or supplies</li>  
+                <li> Support specific disasters</li>  
+                <li>Track donation impact</li>
+                <li>Ensure transparent usage</li>   
+            </p>
+        </div>
+
+        <div class="role-box">
+            <h5>Admin / Authority</h5>
+            <p>
+                <li>Verify Disaster Report</li>
+                <li>Approve AI recommendation</li>
+                <li>Assign camps and volunteers</li>
+                <li>Moniter full system activity</li>
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CORE FEATURES -->
+<section class="container">
+    <h3 class="text-center mb-4">Core System Features</h3>
+
+    <div class="feature-box">
+        <h5>Realtime Disaster Map</h5>
+        <p>Live tracking of disasters, relief camps, and deployed volunteers.</p>
+    </div>
+
+    <div class="feature-box">
+        <h5>AI-Based Report Validation</h5>
+        <p>Smart system assists in detecting fake or duplicate reports before approval.</p>
+    </div>
+
+    <div class="feature-box">
+        <h5>Needs & Resources Matching</h5>
+        <p>Automatically connects victims’ needs with available volunteers and donors.</p>
+    </div>
+
+    <div class="feature-box">
+        <h5>Transparency Dashboard</h5>
+        <p>Public monitoring of donations, relief distribution, and disaster status.</p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center">
+    <p>© 2026 DisasterAid BD | AI-Assisted Disaster Governance Prototype</p>
+    <p>Aligned with Transparency, Accountability & Ethical AI Principles</p>
+</footer>
+<script src="home.js"></script>
+</body>
+</html>
